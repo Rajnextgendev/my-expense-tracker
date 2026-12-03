@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Smart Expense Tracker</h1>
+        <p>Aap ka apna digital khata.</p>
+    </header>
+
+    <div class="summary-container">
+        <!-- card 1 Total Balance -->
+        <div class="card balance-card">
+            <h2>Total Balance</h2>
+            <p id="balance">PKR 0</p>
+        </div>
+         <!-- card 2 Total Income -->
+        <div class="card income-card">
+            <h2>Total Income</h2>
+            <p id="income">PKR 0</p>
+        </div>
+         <!-- card 3 Total Expanse -->
+        <div class="card expanse-card">
+            <h2>Total Expense</h2>
+            <p id="expanse">PKR 0</p>
+        </div>
+    </div>
+
+    <form action="" id="transaction-form">
+        <label for="text">Title / Description</label>
+        <input type="text" id="text" placeholder="e.g., Grocery, Freelance, Chai..." required>
+
+        <label for="amount">Amount (PKR)</label>
+        <input type="number" id="amount" placeholder="Raqam likhein (e.g., 500)" required />
+
+        <label for="type">Transaction Type</label>
+        <select id="type">
+            <option value="expense">Expense (-)</option>
+            <option value="income">Income (+)</option>
+        </select>
+        <button type="submit">Add Transaction</button>
+    </form>
+
+    <!-- 2. Transaction History List -->
+
+        <!-- 2. Transaction History List with Filter -->
+    <div class="history-container">
+        <div class="history-header">
+            <h2>History</h2>
+            <select id="filter-type">
+                <option value="all">All</option>
+                <option value="income">Income (+)</option>
+                <option value="expense">Expense (-)</option>
+            </select>
+        </div>
+        <ul id="transaction-list"></ul>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
